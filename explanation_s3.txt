@@ -1,0 +1,3 @@
+At Vgs=1.5V an Vds=1.1, the calculated output resistance is approximately
+3.505082kohm. The drain current increases with gate voltage and becomes nearly
+constant in the saturation region.

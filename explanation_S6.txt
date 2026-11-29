@@ -1,0 +1,5 @@
+The SPICE model parameters were modified to obtain a closer match between the
+simulated SPICE characteristics and the reference TCAD curves. The parameters PCLM,
+VSAT, U0, and VTH0 were adjusted from their original values to improve the agreement
+between the curves. Although a perfect match could not be achieved, the modified
+parameters helped bring the simulated results closer to the TCAD characteristics.
